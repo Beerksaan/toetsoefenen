@@ -57,3 +57,4 @@ model Announcement {
   courseId  String
   createdAt DateTime @default(now())
 }
+

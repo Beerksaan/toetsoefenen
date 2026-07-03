@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { verifySession } from "@/app/lib/dal";
 import { prisma } from "@/src/lib/prisma";
+import { DeleteAccountForm } from "@/app/ui/delete-account-form";
 
 export default async function ProfilePage() {
   const session = await verifySession();
@@ -93,6 +94,9 @@ export default async function ProfilePage() {
           )}
         </section>
       )}
+
+      {/* ✅ Delete account component */}
+      <DeleteAccountForm />
     </div>
   );
 }
